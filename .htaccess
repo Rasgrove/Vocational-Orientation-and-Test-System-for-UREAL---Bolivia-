@@ -1,0 +1,89 @@
+# Configuración básica
+Options +FollowSymLinks -MultiViews
+DirectoryIndex index.php
+
+# Charset y codificación
+AddDefaultCharset UTF-8
+AddCharset UTF-8 .html .css .js .xml .json .txt .php
+
+# Configuración adicional de codificación
+php_value default_charset "UTF-8"
+php_value output_encoding "UTF-8"
+php_value mbstring.internal_encoding "UTF-8"
+php_value mbstring.http_output "UTF-8"
+
+# Habilitar mod_rewrite
+RewriteEngine On
+RewriteBase /
+
+# Forzar HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Corregir rutas de assets eliminando doble slash
+RewriteCond %{THE_REQUEST} //
+RewriteRule .* /$0 [R=301,L]
+
+# Permitir acceso directo a archivos y directorios existentes
+RewriteCond %{REQUEST_FILENAME} -f [OR]
+RewriteCond %{REQUEST_FILENAME} -d
+RewriteRule ^ - [L]
+
+# Reglas de reescritura para páginas
+RewriteRule ^paginas/([^/]+)\.php$ index.php?page=$1 [QSA,L]
+
+# Reglas especiales para POV.php
+RewriteCond %{REQUEST_URI} ^/paginas/POV\.php
+RewriteCond %{QUERY_STRING} !^page=pov$ 
+RewriteRule ^ index.php?page=pov [QSA,L]
+
+# Reglas para pregunta.php
+RewriteCond %{REQUEST_URI} ^/paginas/pregunta\.php
+RewriteCond %{HTTP_COOKIE} !PHPSESSID
+RewriteRule ^ index.php?page=login [R,L]
+
+# Permitir acceso a archivos estáticos
+<FilesMatch "\.(css|js|jpg|jpeg|png|gif|ico|woff|woff2|ttf|svg|eot)$">
+    Order Allow,Deny
+    Allow from all
+    Satisfy any
+    Header set Access-Control-Allow-Origin "*"
+    Header set Cache-Control "max-age=31536000"
+</FilesMatch>
+
+# Permitir acceso a directorios específicos
+<Directory "assets">
+    Options FollowSymLinks
+    AllowOverride None
+    Require all granted
+    Order allow,deny
+    Allow from all
+</Directory>
+
+<Directory "admin/css">
+    Options FollowSymLinks
+    AllowOverride None
+    Require all granted
+    Order allow,deny
+    Allow from all
+</Directory>
+
+<Directory "box/css">
+    Options FollowSymLinks
+    AllowOverride None
+    Require all granted
+    Order allow,deny
+    Allow from all
+</Directory>
+
+# Prevenir listado de directorios
+Options -Indexes
+
+# Headers para PHP
+#<FilesMatch "\.php$">
+   # Header set Content-Type "text/html; charset=UTF-8"
+#</FilesMatch>
+
+# Configuración de errores
+php_flag display_errors off
+php_value error_reporting E_ALL & ~E_NOTICE

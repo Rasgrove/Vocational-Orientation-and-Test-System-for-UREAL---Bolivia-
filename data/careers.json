@@ -1,0 +1,88 @@
+{
+  "careers":[
+    {
+      "name":"No hemos encontrado una carrera",
+      "code":"0"
+    },
+    {
+      "name":"Ingeniería Forestal, Ingeniería Zootecnia, Ingeniería Mecánica, Educación Física, Tecnología Médica, Policía Nacional (Oficiales), Educación, Administración.",
+      "code":"ERS"
+    },
+    {
+      "name":"Arte dramático, Danza (ballet, folklórico, moderno), Educación, Educación (de idioma extranjero), Ciencias de la Comunicación (Periodismo, relaciones públicas, publicidad), Psicología, Tecnología Médica.",
+      "code":"ESA"
+    },
+    {
+      "name":"Arte dramático, Danza (ballet, folklórico, moderno), Educación, Educación (de idioma extranjero), Ciencias de la Comunicación (Periodismo, relaciones públicas, publicidad), Psicología, Tecnología Médica.",
+      "code":"ESA"
+    },
+    {
+      "name":"Arquitectura, Meteorología, Medicina Humana, Geología, Geografía, Física, Antropología, Astronomía, Química, Arqueología, Artes: Gráfico, Escultura, Grabado, Pintura.",
+      "code":"AIR"
+    },
+    {
+      "name":"Arte dramático, Danza (ballet, folklórico, moderno), Educación, Educación (de idioma extranjero), Ciencias de la Comunicación (Periodismo, relaciones públicas, publicidad), Psicología, Tecnología Médica.",
+      "code":"ESA"
+    },
+    {
+      "name":"Administración de Empresas, Psicología (Organizacional), Trabajo Social, Educación Física, Relaciones Industriales, Cooperativismo, Educación, Contador Público.",
+      "code":"ESC"
+    },
+    {
+      "name":"Biología, Farmacia y bioquímica, Administración, Licenciado en nutrición, Medicina Humana, Educación Física, Historia, Educación.",
+      "code":"ESI"
+    },
+    {
+      "name":"Arte dramático, Danza (ballet, folklórico, moderno), Educación, Educación (de idioma extranjero), Ciencias de la Comunicación (Periodismo, relaciones públicas, publicidad), Psicología, Tecnología Médica.",
+      "code":"AES"
+    },
+    {
+      "name":"Arte dramático, Danza (ballet, folklórico, moderno), Educación, Educación (de idioma extranjero), Ciencias de la Comunicación (Periodismo, relaciones públicas, publicidad), Psicología, Tecnología Médica.",
+      "code":"SAE"
+    },
+    {
+      "name":"Ingenierías: Mecánica, de Petróleo, de minas, Agrónoma, de Sistemas, Mecánica de fluidos, Mecánica eléctrica, Metalúrgica, Pesquera, Textil, Administrativa, Aeronáutica, Química, Civil, Electrónica, Industrial, Agrícola, De Higiene y Seguridad Industrial, Sanitaria, Oficial de Marina, Oficial de Aviación, Oficial del Ejército, Administración, Física.",
+      "code":"IRE"
+    },
+    {
+      "name":"Ingenierías: Mecánica, de Petróleo, de minas, Agrónoma, de Sistemas, Mecánica de fluidos, Mecánica eléctrica, Metalúrgica, Pesquera, Textil, Administrativa, Aeronáutica, Química, Civil, Electrónica, Industrial, Agrícola, De Higiene y Seguridad Industrial, Sanitaria, Oficial de Marina, Oficial de Aviación, Oficial del Ejército, Administración, Física.",
+      "code":"EIR"
+    },
+    {
+      "name":"Ingenierías: Mecánica, de Petróleo, de minas, Agrónoma, de Sistemas, Mecánica de fluidos, Mecánica eléctrica, Metalúrgica, Pesquera, Textil, Administrativa, Aeronáutica, Química, Civil, Electrónica, Industrial, Agrícola, De Higiene y Seguridad Industrial, Sanitaria, Oficial de Marina, Oficial de Aviación, Oficial del Ejército, Administración, Física.",
+      "code":"IRE"
+    },
+    {
+      "name":"Ingeniería en Sistemas, Ingeniería Civil",
+      "code":"IRC"
+    },
+    {
+      "name":"Arte dramático, Danza (ballet, folklórico, moderno), Educación, Educación (de idioma extranjero), Ciencias de la Comunicación (Periodismo, relaciones públicas, publicidad), Psicología, Tecnología Médica.",
+      "code":"ASE"
+    },
+    {
+      "name":"Medicina",
+      "code":"IRS"
+    },
+    {
+      "name":"Odontología",
+      "code":"IRS"
+    },
+    {
+      "name":"Lingüística, Investigación Operativa, Economía, Matemáticas Puras, Estadística, Medicina Humana, Enfermería, Tecnología Médica.",
+      "code":"SIA"
+    },
+    {
+      "name":"Biología, Farmacia y bioquímica, Administración, Licenciado en nutrición, Medicina Humana, Educación Física, Historia, Educación.",
+      "code":"IES"
+    },
+    {
+      "name":"Educación (de matemáticas), Tecnología médica, Educación, Contabilidad, Traducción e intérprete",
+      "code":"SIC"
+    }
+
+
+  ]
+
+
+}

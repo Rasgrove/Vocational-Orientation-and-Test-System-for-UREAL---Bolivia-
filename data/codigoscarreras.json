@@ -1,0 +1,133 @@
+{
+  "careers":[
+    {
+      "name":"No hemos encontrado una carrera"
+    },
+    {
+      "name":"Administración de Empresas, Psicología (Organizacional), Trabajo Social, Educación Física, Relaciones Industriales, Cooperativismo, Educación, Contador Público",
+      "R":"0",
+      "I":"0",
+      "A":"0",
+      "S":"1",
+      "E":"1",
+      "C":"1"
+    },
+    {
+      "name":"Lingüística, Investigación Operativa, Economía, Matemáticas Puras, Estadística, Medicina Humana, Enfermería, Tecnología Médica, Psicología (Clínica/educacional), Literatura, Traducción e Interpretación, Filosofía, Música, Educación, Derecho, Sociología, Trabajo Social, Sacerdote/Monja, Bibliotecología, Educación Especial",
+      "R":"0",
+      "I":"1",
+      "A":"1",
+      "S":"1",
+      "E":"0",
+      "C":"0"
+    },
+    {
+      "name":"Arte dramático, Danza (ballet, folklórico, moderno), Educación, Educación (de idioma extranjero), Ciencias de la Comunicación (Periodismo, relaciones públicas, publicidad), Psicología, Tecnología Médica, Diplomacia, Administración, Derecho, Economía, Guía de Turismo",
+      "R":"0",
+      "I":"0",
+      "A":"1",
+      "S":"1",
+      "E":"1",
+      "C":"0"
+    },
+    {
+      "name":"Ingenierías (Mecánica, de Petróleo, de minas, Agrónoma, Mecánica de fluidos, Mecánica eléctrica, Metalúrgica, Pesquera, Textil, Administrativa, Aeronáutica, Química, Civil, Electrónica, Industrial, Agrícola, De Higiene y Seguridad Industrial, Sanitaria), Oficial de Marina, Oficial de Aviación, Oficial del Ejército, Administración, Física",
+      "R":"1",
+      "I":"1",
+      "A":"0",
+      "S":"0",
+      "E":"1",
+      "C":"0"
+    },
+    {
+      "name":"Biología, Farmacia y bioquímica, Administración, Licenciado en nutrición, Medicina Humana, Educación Física, Historia, Educación",
+      "R":"0",
+      "I":"1",
+      "S":"1",
+      "E":"1",
+      "A":"0",
+      "C":"0"
+    },
+    {
+      "name":"Educación (de matemáticas), Tecnología médica, Educación, Contabilidad, Traducción e intérprete",
+      "R":"0",
+      "I":"1",
+      "A":"0",
+      "S":"1",
+      "C":"1",
+      "E":"0"
+    },
+    {
+      "name":"Ingeniería Forestal, Ingeniería Zootecnia, Ingeniería Mecánica, Educación Física, Tecnología Médica, Policía Nacional (Oficiales), Educación, Administración",
+      "R":"1",
+      "E":"1",
+      "S":"1",
+      "I":"0",
+      "A":"0",
+      "C":"0"
+    },
+    {
+      "name":"Bramatología y nutrición, Cocina nacional e internacional, Sastrería/modistería",
+      "R":"1",
+      "S":"1",
+      "C":"1",
+      "I":"0",
+      "A":"0",
+      "E":"0"
+    },
+    {
+      "name":"Matemáticas (actuario), Administración (bancaria), Economista (Analista Financiero)",
+      "R":"0",
+      "I":"1",
+      "C":"1",
+      "E":"1",
+      "A":"0",
+      "S":"0"
+    },
+    {
+      "name":"Bibliotecología y Ciencias de la información, Secretariado, Peluquería, Manicurista",
+      "R":"0",
+      "I":"0",
+      "A":"1",
+      "S":"1",
+      "C":"1",
+      "E":"0"
+    },
+    {
+      "name":"Arquitectura, Meteorología, Medicina Humana, Geología, Geografía, Física, Antropología, Astronomía, Química, Arqueología, Artes (Gráfico, Escultura, Grabado, Pintura)",
+      "R":"1",
+      "I":"1",
+      "A":"1",
+      "S":"0",
+      "E":"0",
+      "C":"0"
+    },
+    {
+      "name":"Administración, Administración hotelera, Administración de turismo",
+      "R":"1",
+      "C":"1",
+      "E":"1",
+      "I":"0",
+      "A":"0",
+      "S":"0"
+    },
+    {
+      "name":"Decoración de interiores (Se recomienda evaluación adicional)",
+      "R":"0",
+      "I":"1",
+      "A":"1",
+      "E":"1",
+      "C":"0",
+      "S":"0"
+    },
+    {
+      "name":"Locución de radio y T.V. (Se recomienda evaluación adicional)",
+      "R":"1",
+      "E":"1",
+      "A":"1",
+      "I":"0",
+      "C":"0",
+      "S":"0"
+    }
+  ]
+}

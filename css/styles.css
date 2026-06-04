@@ -1,0 +1,1229 @@
+/* -- custom css for Bootstrap 3.x --*/
+
+/* move special fonts to HTML head for better performance */
+/*@import url(http://fonts.googleapis.com/css?family=Voltaire);*/
+/*@import url(https://fonts.googleapis.com/css?family=Source+Sans+Pro);*/
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family:'Times New Roman', Times, serif;
+}
+
+/* fix bs3 horizontal scrollbar bug */
+.row { margin: 0; padding: 0 }
+
+.descr {
+  width: 90%;
+  border-radius: 3px;
+  background-color: rgba(255,255,255,0.1);
+}
+
+/* use special fonts in certain elements */
+h1,h2,h3,h4,.lead,.description, .btn,.navbar a {
+  text-transform:uppercase;
+  font-family:'Times New Roman', Times, serif;
+  letter-spacing:2px;
+}
+
+.links a:hover, a:visited, a:link, a:active {
+  color: #999999;
+  text-decoration: none;
+}
+
+.paragraphs {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 18px;
+  letter-spacing:0.6px;
+}
+
+.paragraphs .title {
+  font-family: 'Source Sans Pro', sans-serif;
+  font-size: 20px;
+  letter-spacing:1px;
+  font-weight: 700;
+}
+
+/* xs < 768 */
+@media screen and (max-width: 767px) {
+  .header h1 {
+    font-size:2em;
+    -webkit-text-stroke: 1px rgba(f,f,f,0.1);
+    color:#431a6d;
+    color:#fff;
+    margin-left:-5px;
+    margin-bottom:5px;
+    text-transform:uppercase;
+  }
+
+  .header .lead {
+    color:#dc3545; /* Cambiado de #d46054 */
+    font-size:1em;
+  }
+
+  .cursor-help {
+    cursor:help;
+  }
+
+  .header .description {
+    color:white;
+    font-size:2em;
+  }
+
+  .carrera {
+    font-size:2em;
+
+  }
+
+  .subcarrera {
+    font-size:1em;
+
+  }
+}
+
+.btn-margin-top {
+  margin-top: 10px;
+}
+.btn-margin-bottom {
+  margin-bottom: 10px;
+}
+
+
+/* sm */
+@media screen and (min-width: 768px) {
+  .header h1 {
+    font-size:40px;
+    -webkit-text-stroke: 1px rgba(f,f,f,0.1);
+    color:#431a6d;
+    color:#fff;
+    margin-left:-5px;
+    margin-bottom:5px;
+    text-transform:uppercase;
+  }
+
+  .header .lead {
+    color:#dc3545; /* Cambiado de #d46054 */
+    font-size:16px;
+  }
+
+  .header .description {
+    color:white;
+    font-size:2em;
+  }
+
+}
+
+/* md */
+@media screen and (min-width: 992px) {
+  .header h1 {
+    font-size:80px;
+    -webkit-text-stroke: 1px rgba(f,f,f,0.1);
+    color:#431a6d;
+    color:#fff;
+    margin-left:-5px;
+    margin-bottom:5px;
+    text-transform:uppercase;
+  }
+
+  .header .lead {
+    color:#dc3545; /* Cambiado de #d46054 */
+    font-size:25px;
+  }
+
+  .header .description {
+    color:white;
+    font-size:2em;
+  }
+
+}
+
+/* lg */
+@media screen and (min-width: 1200px) {
+  .header h1 {
+    font-size:80px;
+    -webkit-text-stroke: 1px rgba(f,f,f,0.1);
+    color:#431a6d;
+    color:#fff;
+    margin-left:-5px;
+    margin-bottom:5px;
+    text-transform:uppercase;
+  }
+
+  .header .lead {
+    color:#dc3545; /* Cambiado de #d46054 */
+    font-size:25px;
+  }
+
+  .header .description {
+    color:white;
+    font-size:2em;
+  }
+
+}
+
+@media print {
+  #bar {
+    display:none;
+  }
+
+  .links {
+    display:none;
+  }
+}
+
+
+.space {
+  padding-top:100px;
+}
+
+
+h1 {
+  font-size:50px;
+}
+
+/* make images gray */
+img.grayscale {
+    filter: url("data:image/svg+xml;utf8,<svg xmlns=\'http://www.w3.org/2000/svg\'><filter id=\'grayscale\'><feColorMatrix type=\'matrix\' values=\'0.3333 0.3333 0.3333 0 0 0.3333 0.3333 0.3333 0 0 0.3333 0.3333 0.3333 0 0 0 0 0 1 0\'/></filter></svg>#grayscale"); /* Firefox 10+, Firefox on Android */
+    filter: gray; /* IE6-9 */
+    -webkit-filter: grayscale(100%); /* Chrome 19+, Safari 6+, Safari 6+ iOS */
+}
+
+.icon-bar {
+   background-color:#fff;
+}
+
+.scroll-down a, .scroll-top a {
+   color:#ffffff;
+}
+
+.scroll-down {
+   position:fixed;
+   bottom:20%;
+   right:0%;
+   color:#f9f9f9;
+}
+
+.scroll-top {
+  background-color:#dbdbdb;
+}
+
+.vert {
+  vertical-align: middle;
+  width:100%;
+  padding-top:4%;
+  text-align:center;
+}
+
+.header .btn-lg, .header .btn-md {
+   font-size: 24px;
+   padding: 15px 30px;
+   border-radius: 8px;
+   margin: 15px;
+   min-width: 200px;
+   text-transform: uppercase;
+   font-weight: bold;
+   transition: all 0.3s ease;
+   background-color: rgba(255, 255, 255, 0.2);
+   border: 2px solid #ffffff;
+   color: #ffffff;
+}
+
+.header .btn-md {
+  font-size: 20px;
+  padding: 12px 24px;
+  min-width: 150px;
+}
+
+.header .btn-lg:hover, .header .btn-md:hover {
+  background-color: #ffffff;
+  color: #dc3545;
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.navbar a {
+  color:#fff;
+  font-size:14px;
+}
+
+.navbar-bold.affix {
+  background-color: #b02a37; /* Un tono más oscuro del rojo principal */
+}
+
+.navbar-bold {
+  background-color: #dc3545; /* Cambiado de #f68076 */
+  font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;
+}
+
+.navbar-bold li a:hover, .navbar-bold li.active {
+  background-color: #b02a37; /* Un tono más oscuro del rojo principal */
+}
+
+.header {
+  height: 100%;
+  background: #dc3545 url('/assets/bg-min-resized.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* use alt in navbar and header for different color */
+
+.alt {
+  background-color: #bb2d3b; /* Un tono ligeramente más oscuro del rojo principal */
+}
+
+.alt .lead {
+  color: white;
+}
+
+.alt.affix {
+  background-color: #a52834; /* Un tono aún más oscuro del rojo principal */
+}
+
+.alt li a:hover, .alt li.active {
+  background-color: #bb2d3b; /* Un tono ligeramente más oscuro del rojo principal */
+}
+
+.margin-bottom{
+  margin-bottom:10px;
+}
+
+
+.blurb {
+  padding: 50px 0;
+  background-color:#fefefe;
+}
+
+.blurb .panel {
+  background-color:transparent;
+}
+
+.bright {
+  background: #dbdbdb url('http://www.bootply.com/assets/example/pt_topo.png') repeat center center fixed; 
+  color:#777;
+}
+
+.descriptions {
+  background: #dc3545; /* Cambiado de #222334 */
+  padding: 50px 0;
+  color: #ffffff;
+}
+
+.descriptions-item {
+  margin-bottom: 15px;
+  max-width: 1200px; /* Ajusta este valor según sea necesario */
+  margin: 0 auto;
+}
+
+.descriptions-item > i {
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  display: inline-block;
+  font-size: 56px;
+  width: 140px;
+  height: 140px;
+  line-height: 136px;
+  vertical-align: middle; 
+  text-align: center;
+}
+
+.descriptions-item > i:hover {
+  font-size: 68px;
+}
+
+.callout {
+  color: #ffffff;
+  padding-top:7%;
+  height: 100%;
+  width: 100%;
+  background: url('http://www.bootply.com/assets/example/bg_suburb.jpg') no-repeat center center fixed; 
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+}
+
+.gallery {
+  padding: 50px 0;
+}
+
+.call-to-action {
+  background: #eeeeee;
+  padding: 50px 0;
+}
+
+.call-to-action .btn {
+  margin: 10px;
+}
+
+footer {
+  margin-top: auto;
+  padding: 100px 0;
+  background-color: #dc3545;
+  width: 100%;
+}
+
+footer p {
+  font-size: 18px;
+  line-height: 1.5;
+  color: #ffffff;
+  margin-bottom: 0; /* Elimina el margen inferior */
+}
+
+footer a {
+  font-size: 18px;
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+footer a:hover {
+  color: #f8f9fa;
+}
+
+/* Asegúrate de que el contenido principal no empuje el footer fuera de la vista */
+#inicio, .descriptions, #test {
+  flex: 1 0 auto;
+}
+
+/* -- end custom css for Bootstrap 3.x --*/
+
+.pagination > .active > a,
+.pagination > .active > span,
+.pagination > .active > a:hover,
+.pagination > .active > span:hover,
+.pagination > .active > a:focus,
+.pagination > .active > span:focus {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+#restablecer, #imprimir {
+  font-size: 22px;
+  padding: 15px 30px;
+  margin: 15px;
+  min-width: 250px;
+  border-radius: 10px;
+  text-transform: uppercase;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+#restablecer:hover, #imprimir:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.instructions {
+  font-size: 18px;  
+  line-height: 1.5;  
+  margin-bottom: 20px;  
+  color: #333;  
+}
+
+.header h1.title {
+  font-size: 80px;
+  color: #dc3545; /* Color rojo principal */
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5); /* Sombra para mejorar la legibilidad */
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.header .lead {
+  font-size: 30px;
+  color: #333; /* Color oscuro para contrastar */
+  background-color: rgba(255,255,255,0.7); /* Fondo semi-transparente */
+  padding: 10px 20px;
+  border-radius: 5px;
+  display: inline-block;
+  margin-bottom: 30px;
+}
+
+@media screen and (max-width: 768px) {
+  .header h1.title {
+    font-size: 50px;
+  }
+  
+  .header .lead {
+    font-size: 20px;
+  }
+}
+
+.descriptions h1 {
+  font-size: 3.2em;  
+  margin-bottom: 30px;
+  color: #ffffff;
+}
+
+.descriptions-item p {
+  font-size: 18px;  
+  line-height: 1.6; 
+  margin-bottom: 20px;
+  color: #ffffff;
+  text-align: justify; /* Para una mejor distribución del texto */
+}
+
+.conoce-carrera {
+  background-color: #ffc107;
+  padding: 50px 0;
+  color: #000000; /* Cambiamos el color del texto a negro para mejor contraste */
+}
+
+
+.conoce-carrera h1 {
+  font-size: 3.5em;
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+.conoce-carrera p {
+  font-size: 1.2em;
+  line-height: 1.6;
+  color: #000000;
+}
+
+.conoce-carrera .fa {
+  color: #000000;
+  font-size: 3em;
+  margin-bottom: 15px;
+}
+
+.fondo-amarillo {
+    background-color: #ffc107;
+}
+
+.descriptions {
+  background: #dc3545; /* Cambiado de #222334 */
+  padding: 50px 0;
+  color: #ffffff;
+}
+
+.descriptions-item {
+  margin-bottom: 15px;
+  max-width: 1200px; /* Ajusta este valor según sea necesario */
+  margin: 0 auto;
+}
+
+.descriptions-item > i {
+  border: 3px solid #ffffff;
+  border-radius: 50%;
+  display: inline-block;
+  font-size: 56px;
+  width: 140px;
+  height: 140px;
+  line-height: 136px;
+  vertical-align: middle; 
+  text-align: center;
+}
+
+.descriptions-item > i:hover {
+  font-size: 68px;
+}
+
+.callout {
+  color: #ffffff;
+  padding-top:7%;
+  height: 100%;
+  width: 100%;
+  background: url('http://www.bootply.com/assets/example/bg_suburb.jpg') no-repeat center center fixed; 
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+}
+
+.gallery {
+  padding: 50px 0;
+}
+
+.call-to-action {
+  background: #eeeeee;
+  padding: 50px 0;
+}
+
+.call-to-action .btn {
+  margin: 10px;
+}
+
+footer {
+  margin-top: auto;
+  padding: 100px 0;
+  background-color: #dc3545;
+  width: 100%;
+}
+
+footer p {
+  font-size: 18px;
+  line-height: 1.5;
+  color: #ffffff;
+  margin-bottom: 0; /* Elimina el margen inferior */
+}
+
+footer a {
+  font-size: 18px;
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+footer a:hover {
+  color: #f8f9fa;
+}
+
+/* Asegúrate de que el contenido principal no empuje el footer fuera de la vista */
+#inicio, .descriptions, #test {
+  flex: 1 0 auto;
+}
+
+/* -- end custom css for Bootstrap 3.x --*/
+
+.pagination > .active > a,
+.pagination > .active > span,
+.pagination > .active > a:hover,
+.pagination > .active > span:hover,
+.pagination > .active > a:focus,
+.pagination > .active > span:focus {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+#restablecer, #imprimir {
+  font-size: 22px;
+  padding: 15px 30px;
+  margin: 15px;
+  min-width: 250px;
+  border-radius: 10px;
+  text-transform: uppercase;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+#restablecer:hover, #imprimir:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.instructions {
+  font-size: 18px;  
+  line-height: 1.5;  
+  margin-bottom: 20px;  
+  color: #333;  
+}
+
+.header h1.title {
+  font-size: 80px;
+  color: #dc3545; /* Color rojo principal */
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.5); /* Sombra para mejorar la legibilidad */
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.header .lead {
+  font-size: 30px;
+  color: #333; /* Color oscuro para contrastar */
+  background-color: rgba(255,255,255,0.7); /* Fondo semi-transparente */
+  padding: 10px 20px;
+  border-radius: 5px;
+  display: inline-block;
+  margin-bottom: 30px;
+}
+
+@media screen and (max-width: 768px) {
+  .header h1.title {
+    font-size: 50px;
+  }
+  
+  .header .lead {
+    font-size: 20px;
+  }
+}
+
+.descriptions h1 {
+  font-size: 3.2em;  
+  margin-bottom: 30px;
+  color: #ffffff;
+}
+
+.descriptions-item p {
+  font-size: 18px;  
+  line-height: 1.6; 
+  margin-bottom: 20px;
+  color: #ffffff;
+  text-align: justify; /* Para una mejor distribución del texto */
+}
+
+.conoce-carrera {
+  background-color: #ffc107;
+  padding: 50px 0;
+  color: #000000; /* Cambiamos el color del texto a negro para mejor contraste */
+}
+
+
+.conoce-carrera h1 {
+  font-size: 3.5em;
+  margin-bottom: 20px;
+  color: #000000;
+}
+
+.conoce-carrera p {
+  font-size: 1.2em;
+  line-height: 1.6;
+  color: #000000;
+}
+
+.conoce-carrera .fa {
+  color: #000000;
+  font-size: 3em;
+  margin-bottom: 15px;
+}
+
+.btn-exit {
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-exit:hover {
+    background-color: #c82333;
+}
+
+.btn-danger.btn-lg {
+    background-color: #dc3545; /* Puedes ajustar este color si lo deseas */
+    border-color: #dc3545;
+}
+
+.btn-danger.btn-lg:hover {
+    background-color: #c82333; /* Color más oscuro para el efecto hover */
+    border-color: #bd2130;
+}
+
+/* Estilo para el título de la sección */
+[ng-binding]:not(p) {
+    font-family: 'Times New Roman', Times, serif !important;
+    font-size: 24px !important;
+    font-weight: bold !important;
+    color: #333333 !important;
+    margin: 10px 0px !important;
+    padding: 10px !important;
+    background-color: #f0f0f0 !important;
+    border-left: 5px solid #dc3545 !important;
+}
+
+/* Estilo para las instrucciones */
+p[ng-binding] {
+    font-family: 'Times New Roman', Times, serif !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    background-color: #f8f9fa !important;
+    padding: 10px !important;
+    border-left: 5px solid #dc3545 !important;
+    margin-bottom: 20px !important;
+}
+
+.capitalize-first {
+    display: inline-block;
+}
+
+.capitalize-first::first-letter {
+    text-transform: uppercase;
+}
+
+.capitalize-first span {
+    text-transform: lowercase;
+}
+
+@media (max-width: 768px) {
+    #services .container {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    #services .card {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+/* Estilo para el contenedor de preguntas */
+.table-responsive {
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    overflow-x: auto; /* Permite scroll horizontal si es necesario */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+/* Estilo para la tabla de preguntas */
+.table-striped {
+    width: 100%;
+    margin-bottom: 0;
+}
+
+.table-striped thead th {
+    background-color: #dc3545;
+    color: white;
+    text-transform: uppercase;
+    font-weight: bold;
+    border: none;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(220, 53, 69, 0.05);
+}
+
+/* Estilo para las preguntas */
+.table-striped tbody th h4 {
+    margin: 0;
+    padding: 10px 0;
+    font-size: 16px;
+    color: #333;
+}
+
+/* Estilo para los botones de respuesta */
+.table-striped tbody td .btn {
+    margin: 2px;
+    transition: all 0.3s ease;
+}
+
+.table-striped tbody td .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.table-striped tbody td .btn:not(:disabled):hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Estilo para preguntas respondidas */
+.table-striped tbody tr.answered {
+    background-color: rgba(40, 167, 69, 0.1);
+}
+
+/* Estilo para preguntas actuales */
+.table-striped tbody tr.current-question {
+    background-color: rgba(255, 193, 7, 0.1);
+    font-weight: bold;
+}
+
+/* Estilo para preguntas futuras */
+.table-striped tbody tr.future-question {
+    opacity: 0.5;
+}
+
+/* Estilos generales para la tabla */
+.table-responsive {
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    overflow-x: auto; /* Permite scroll horizontal si es necesario */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.table-striped {
+    width: 100%;
+    margin-bottom: 0;
+}
+
+/* Estilos para dispositivos móviles */
+@media screen and (max-width: 767px) {
+    .table-striped, 
+    .table-striped thead, 
+    .table-striped tbody, 
+    .table-striped th, 
+    .table-striped td, 
+    .table-striped tr {
+        display: block;
+    }
+    
+    .table-striped thead tr {
+        position: absolute;
+        top: -9999px;
+        left: -9999px;
+    }
+    
+    .table-striped tr {
+        border: 1px solid #ccc;
+        margin-bottom: 10px;
+    }
+    
+    .table-striped td {
+        border: none;
+        position: relative;
+        padding-left: 50%;
+        text-align: left;
+    }
+    
+    .table-striped td:before {
+        position: absolute;
+        top: 6px;
+        left: 6px;
+        width: 45%;
+        padding-right: 10px;
+        white-space: nowrap;
+        content: attr(data-label);
+        font-weight: bold;
+    }
+    
+    /* Ajustes para los botones en móvil */
+    .table-striped td .btn {
+        display: inline-block;
+        width: 48%;
+        margin: 1%;
+    }
+}
+
+/* Estilos para el título de la sección */
+.section-title {
+    background-color: #dc3545;
+    color: white;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Estilos para las preguntas */
+.question-text {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* Estilos existentes se mantienen igual para pantallas grandes */
+
+/* Estilos para dispositivos móviles */
+@media screen and (max-width: 767px) {
+    .table-striped tbody tr {
+        display: flex;
+        flex-direction: column;
+        border-bottom: 1px solid #dee2e6;
+        padding: 10px 0;
+    }
+
+    .table-striped tbody th,
+    .table-striped tbody td {
+        width: 100%;
+        text-align: left;
+        padding: 5px 10px;
+    }
+
+    .table-striped tbody th h4 {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .table-striped tbody td .btn {
+        display: inline-block;
+        width: calc(50% - 5px);
+        margin: 0 2px;
+        padding: 5px;
+        font-size: 12px;
+    }
+
+    .table-striped thead {
+        display: none;
+    }
+}
+
+/* Ajuste adicional para asegurar que el texto no se corte */
+.capitalize-first span {
+    word-break: break-word;
+}
+
+/* Estilos generales */
+.table-striped {
+    width: 100%;
+    margin-bottom: 0;
+}
+
+.table-striped tbody th h4 {
+    font-size: 16px;
+    line-height: 1.4;
+    margin: 0;
+}
+
+/* Estilos para PC */
+@media screen and (min-width: 768px) {
+    .table-striped thead th:last-child,
+    .table-striped tbody td:last-child {
+        width: 300px; /* Ancho fijo para la columna de SELECCIÓN */
+        text-align: right; /* Alineamos los botones a la derecha */
+        padding-right: 30px; /* Aumentamos el espacio a la derecha */
+    }
+
+    .table-striped tbody th {
+        padding-right: 15px;
+    }
+
+    .table-striped tbody td .btn {
+        margin-left: 5px; /* Añadimos un poco más de margen izquierdo */
+    }
+}
+
+/* Estilos para celulares */
+@media screen and (max-width: 767px) {
+    .table-striped thead {
+        display: none;
+    }
+
+    .table-striped tbody tr {
+        display: flex;
+        flex-direction: column;
+        border-bottom: 1px solid #dee2e6;
+        padding: 10px 0;
+    }
+
+    .table-striped tbody th,
+    .table-striped tbody td {
+        width: 100%;
+        text-align: left;
+        padding: 5px 10px;
+    }
+
+    .table-striped tbody th h4 {
+        font-size: 16px;
+        margin-bottom: 10px;
+        word-wrap: break-word;
+        overflow-wrap: break-word;
+        hyphens: auto;
+        white-space: normal; /* Asegura que el texto se ajuste */
+    }
+
+    .table-striped tbody td {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .table-striped tbody td .btn {
+        width: 48%;
+        font-size: 14px;
+        padding: 5px;
+    }
+}
+
+/* Ajuste adicional para asegurar que el texto no se corte */
+.capitalize-first span {
+    word-break: break-word;
+}
+
+/* Aseguramos que todas las palabras se ajusten correctamente */
+.table-striped tbody th,
+.table-striped tbody td {
+    word-break: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+}
+
+/* Estilos generales */
+.header h1, .section-title {
+    font-size: 2em;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+    max-width: 100%;
+    padding: 0 10px;
+    box-sizing: border-box;
+}
+
+.table-striped {
+    width: 100%;
+    margin-bottom: 0;
+    table-layout: fixed;
+}
+
+.table-striped thead th,
+.table-striped tbody th,
+.table-striped tbody td {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
+}
+
+/* Estilos para PC */
+@media screen and (min-width: 768px) {
+    .table-striped thead th:last-child,
+    .table-striped tbody td:last-child {
+        width: 300px; /* Ancho fijo para la columna de SELECCIÓN */
+        text-align: right; /* Alineamos los botones a la derecha */
+        padding-right: 30px; /* Aumentamos el espacio a la derecha */
+    }
+
+    .table-striped tbody th {
+        padding-right: 15px;
+    }
+
+    .table-striped tbody td .btn {
+        margin-left: 5px; /* Añadimos un poco más de margen izquierdo */
+    }
+}
+
+/* Estilos para celulares */
+@media screen and (max-width: 767px) {
+    .header h1, .section-title {
+        font-size: 1.5em;
+    }
+
+    .table-striped thead {
+        display: none;
+    }
+
+    .table-striped tbody tr {
+        display: flex;
+        flex-direction: column;
+        border-bottom: 1px solid #dee2e6;
+        padding: 10px 0;
+    }
+
+    .table-striped tbody th,
+    .table-striped tbody td {
+        width: 100%;
+        text-align: left;
+        padding: 5px 10px;
+    }
+
+    .table-striped tbody th h4 {
+        font-size: 16px;
+        margin-bottom: 10px;
+    }
+
+    .table-striped tbody td {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .table-striped tbody td .btn {
+        width: 48%;
+        font-size: 14px;
+        padding: 5px;
+    }
+}
+
+/* Estilos generales para la sección de auto-evaluaciones */
+.auto-evaluacion {
+    margin-bottom: 30px;
+    padding: 15px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.auto-evaluacion h2 {
+    font-size: 1.5em;
+    margin-bottom: 15px;
+    color: #333;
+    text-align: center;
+}
+
+.auto-evaluacion p {
+    font-size: 1em;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.habilidad {
+    margin-bottom: 20px;
+}
+
+.habilidad h3 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    color: #007bff;
+    text-align: center;
+}
+
+.escala {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.escala-item {
+    text-align: center;
+    flex: 1;
+}
+
+.botones-evaluacion {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.botones-evaluacion button {
+    margin: 5px;
+    padding: 10px 15px;
+    font-size: 1em;
+    border: none;
+    border-radius: 5px;
+    color: #495057;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s, transform 0.2s;
+}
+
+/* Colores sutiles para los botones */
+.botones-evaluacion button:nth-child(1) { background-color: #ffcccb; } /* Rojo muy claro */
+.botones-evaluacion button:nth-child(2) { background-color: #ffdab9; } /* Melocotón claro */
+.botones-evaluacion button:nth-child(3) { background-color: #fffacd; } /* Amarillo limón claro */
+.botones-evaluacion button:nth-child(4) { background-color: #e6f3ff; } /* Azul muy claro */
+.botones-evaluacion button:nth-child(5) { background-color: #e0ffff; } /* Cian claro */
+.botones-evaluacion button:nth-child(6) { background-color: #ccffcc; } /* Verde claro */
+.botones-evaluacion button:nth-child(7) { background-color: #98fb98; } /* Verde pálido */
+
+.botones-evaluacion button:hover,
+.botones-evaluacion button.active {
+    background-color: #007bff;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* Ajuste para mejorar la visibilidad del texto en los botones */
+.botones-evaluacion button {
+    font-weight: bold;
+    text-shadow: 0 0 2px rgba(255,255,255,0.5);
+}
+
+.btn-restablecer {
+    display: block;
+    margin: 20px auto 0;
+    padding: 10px 20px;
+    font-size: 1em;
+    background-color: #dc3545;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-restablecer:hover {
+    background-color: #c82333;
+}
+
+/* Ajustes para móviles */
+@media screen and (max-width: 767px) {
+    .auto-evaluacion h2 {
+        font-size: 1.3em;
+    }
+
+    .habilidad h3 {
+        font-size: 1.1em;
+    }
+
+    .escala {
+        flex-wrap: wrap;
+    }
+
+    .escala-item {
+        flex-basis: 33.33%;
+        margin-bottom: 10px;
+    }
+
+    .botones-evaluacion button {
+        flex-basis: calc(33.33% - 10px);
+        font-size: 0.9em;
+        padding: 8px 12px;
+    }
+}
+

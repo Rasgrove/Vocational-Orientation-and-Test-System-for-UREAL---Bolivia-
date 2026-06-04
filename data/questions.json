@@ -1,0 +1,316 @@
+{
+  "sections":[
+    {
+      "name":"Actividades preferidas",
+      "description":"Seleccione 'Me gusta' para indicar aquellas actividades que le gustan o cree que le gustarían hacer. Seleccione 'Me disgusta' para indicar las actividades que le disgustarian hacer o le serian indeferentes.",
+      "questions":[
+        [
+          "Componer artículos eléctricos",
+          "Componer artículos mecánicos",
+          "Construir cosas de madera",
+          "Conducir camiones o tractores",
+          "Trabajar con metalistería o con máquinas",
+          "Manejar un auto o una motocicleta",
+          "Tomar cursos comerciales",
+          "Tomar cursos de dibujo mecánico",
+          "Tomar cursos de carpintería",
+          "Tomar cursos de mecánica automotriz"
+          
+        ],
+        [
+          "Leer libros o publicaciones científicas",
+          "Trabajar en un laboratorio",
+          "Elaborar proyectos científicos",
+          "Construir modelos de cohetes",
+          "Experimentar con equipos de química",
+          "Leer temas especiales por mi cuenta",
+          "Tomar cursos de física",
+          "Tomar cursos de química",
+          "Tomar cursos de geometría",
+          "Tomar cursos de biología"
+          
+        ],
+        [
+          "Trazar, dibujar o pintar",
+          "Asistir a representaciones teatrales",
+          "Diseñar muebles o edificios",
+          "Tocar en una banda, grupo u orquesta",
+          "Tocar un instrumento",
+          "Asistir a recitales, conciertos o espectáculos musicales",
+          "Hacer retratos o fotografías",
+          "Leer obras teatrales",
+          "Leer o escribir poesía",
+          "Tomar cursos de arte"
+          
+        ],
+        [
+          "Escribir cartas a los amigos",
+          "Asistir a servicios religiosos",
+          "Pertenecer a clubs sociales",
+          "Ayudar a los demás con sus problemas personales",
+          "Cuidar niños",
+          "Ir a fiestas",
+          "Bailar",
+          "Concurrir a reuniones y conferencias",
+          "Ir a juegos deportivos",
+          "Hacer nuevos amigos"
+          
+        ],
+        [
+          "Influir en los demás",
+          "Discutir de política",
+          "Manejar mi propio servicio o negocio",
+          "Asistir a conferencias",
+          "Dar pláticas",
+          "Actuar como jefe de cualquier grupo",
+          "Supervisar el trabajo de otros",
+          "Conocer a gente importante",
+          "Encabezar un grupo para alcanzar alguna meta",
+          "Participar en campañas políticas"
+          
+        ],
+        [
+          "Mecanografiar documentos o cartas",
+          "Trabajar haciendo sumas, restas, multiplicaciones y divisiones ya sea en un negocio o para llevar una contabilidad.",
+          "Manejar máquinas de oficina de cualquier tipo.",
+          "Llevar registro detallados de gastos",
+          "Tomar cursos de mecanografía",
+          "Tomar cursos de administración de empresas",
+          "Tomar cursos de contabilidad",
+          "Tomar cursos de matemáticas comerciales",
+          "Archivar cartas, informes o registros",
+          "Escribir cartas comerciales"
+          
+        ]
+      ]
+    },
+
+
+
+
+    {
+      "name":"Habilidades/Competencias",
+      "description":"Marque con un 'Si' aquellas actividades que sabe o quiere saber cómo efectuar. Seleccione 'No' para indicar que no sabe o no quiere aprender cómo efectuar esas actividades.",
+      "questions":[
+        [
+          "Operar un voltímetro",
+          "Ajustar un carburador",
+          "Manejar herramienta motriz para metalurgia, como taladros mecánicos",
+          "Hacer acabados en muebles o en trabajos de ebanistería",
+          "Interpretar copias heliográficas (blue prints)",
+          "Hacer reparaciones eléctricas sencillas",
+          "Reparar muebles",
+          "Hacer diseños mecánicos",
+          "Hacer reparaciones sencillas a un radio o televisor",
+          "Hacer reparaciones sencillas de plomería"
+          
+        ],
+        [
+          "Entender cómo funciona un tubo de vacío",
+          "Nombrar tres alimentos de alto contenido en proteínas",
+          "Entender qué es la 'media vida' de un elemento radioactivo",
+          "Emplear tablas de logaritmos",
+          "Usar una regla de cálculo para multiplicar y dividir",
+          "Manejar un microscopio",
+          "Identificar tres constelaciones",
+          "Describir la función de los glóbulos blancos de la sangre",
+          "Interpretar fórmulas químicas sencillas",
+          "Entender por qué los satélites hechos por el hombre no caen a la tierra"
+          
+        ],
+        [
+          "Participar en duelos o cuartetos corales",
+          "Tocar como solista",
+          "Actuar en obras de teatro",
+          "Hacer lectura de Interpretación",
+          "Bailar danza moderna interpretativa o ballet",
+          "Bosquejar personas para que puedan ser reconocidas",
+          "Hacer pintura o escultura",
+          "Hacer cerámica",
+          "Diseñar ropa, carteles o muebles",
+          "Escribir bien cuentos o poesías"
+          
+        ],
+        [
+          "Saber explicar cosas a otras personas",
+          "Cooperar y trabajar bien con los demás",
+          "Ser buen anfitrión",
+          "Enseñar con facilidad de los niños",
+          "Planear diversiones para una fiesta",
+          "Ayudar a quienes están enojados o afligidos",
+          "Trabajar como voluntario en un hospital, clínica o asilo",
+          "Planear actividades es sociales para escuelas o iglesias",
+          "Hacer un buen juicio de personalidad",
+          "Saber entretener con habilidad a personas mayores que yo"
+          
+        ],
+        [
+          "Supervisar el trabajo de los demás",
+          "Tener facilidad para hacer que las personas hagan las cosas a mi manera",
+          "Tener energía y entusiasmo extraordinarios",
+          "Ser un buen vendedor",
+          "Encabezar un grupo para presentar sugerencias o quejas a una autoridad",
+          "Ganar un premio por trabajar como vendedor o líder",
+          "Organizar un club, grupo o partido",
+          "Emprender mi propio negocio o servicio",
+          "Llegar a ser un líder próspero",
+          "Ser un buen participante en una discusión o debate"
+          
+        ],
+        [
+          "Operar una máquina duplicadora o sumadora",
+          "Tomar taquigrafía",
+          "Archivar correspondencia y otros documentos",
+          "Desempeñar un empleo de oficina",
+          "Manejar una máquina contable",
+          "Manejar una máquina de escribir",
+          "Hacer mucho trabajo de Oficina en poco tiempo",
+          "Usar máquinas calculadoras",
+          "Manejar equipos sencillos de procesamiento de datos como teclados para perforación de tarjetas",
+          "Llevar registros exactos de pagos y ventas"
+          
+        ]
+      ]
+    },
+
+
+
+
+    {
+      "name":"Ocupaciones/Trabajos",
+      "description":"Este es un inventario de sus sentimientos y actitudes hacia los siguientes tipos de trabajo. Indique las ocupaciones que le interesan o le llaman la atención seleccionando 'Si'. Especifique las ocupaciones que le desagradan o que no le interesarían, seleccionando 'No'.",
+      "questions":[
+        [
+          "Mecánico de aviación: repara aeroplanos",
+          "Operador de Central Eléctrica: responsable de que la maquinaria eléctrica funcione",
+          "Maestro plomero: arregla tuberías y fregaderos",
+          "Operador de excavadoras: maneja palas mecánicas y equipo para caminos y grandes construcciones",
+          "Topógrafo: mide distancias para la construcción de edificios y caminos",
+          "Inspector de construcciones: inspecciona los edificios nuevos para verificar que se ajusten a los ordenamientos",
+          "Radio operador: envía y recibe mensajes por radio",
+          "Ayudante de estación de gasolina: sirve gasolina y cambia aceite en las estaciones de gasolina",
+          "Cirujano de árboles: arregla árboles",
+          "Diseñador de herramientas: diseña herramientas para hacer nuevos trabajos",
+          "Fotograbador: hace placas de metal que se usan para imprimir ilustraciones",
+          "Electricista: compone instalaciones eléctricas en los edificios y arregla máquinas eléctricas"
+
+
+        ],
+        [
+          "Meteorólogo: estudia el tiempo",
+          "Biólogo: estudia plantas y animales",
+          "Astrónomo: estudia las estrellas",
+          "Zoólogo: estudia los animales",
+          "Químico: trabaja con sustancias químicas",
+          "Científico Investigador Independiente: hace experimentos científicos",
+          "Escritor de artículos científicos: escribe artículos científicos para revistas, libros o enciclopedias",
+          "Editor de publicaciones científicas: dirige una revista que publica artículos científicos",
+          "Geólogo: estudia la tierra, las rocas, las montañas y los volcanes",
+          "Botánico: estudia las plantas",
+          "Ayudante de Centros de Investigación Científica: hace experimentos y ayuda a los científicos",
+          "Físico: estudia las leyes físicas de la naturaleza (gravemente, magnetismo y movimiento)"
+
+
+        ],
+        [
+          "Poeta: escribe poesía",
+          "Director de Orquesta Sinfónica: dirige a quienes tocan los instrumentos",
+          "Músico: toca un instrumento o canta",
+          "Autor: escribe libros, obras teatrales, poesía y artículos periodísticos",
+          "Escritor Independiente: escribe artículos para revistas o periódicos",
+          "Arreglista musical: escribio música para las letras que otros escriben",
+          "Comerciante en Arte: vende cuadros, pinturas o esculturas",
+          "Instructor teatral: enseña a las personas a ser actores",
+          "Canta: canta en el escenario",
+          "Compositor: escribe música o letra para adaptar a la música",
+          "Director de escena: dirige una obra teatral. Es quien dispone cómo debe actuar los artísticas en el escenario",
+          "Dramaturgo: escribe obras teatrales"
+
+
+        ],
+        [
+          "Misionero foráneo: va a tierras lejanas a enseñar religión",
+          "Experto en delincuencia juvenil: ayuda a los jóvenes que tienen problemas con la ley",
+          "Terapeuta de lenguaje: enseña a las personas a corregir sus problemas de lenguaje",
+          "Consejero matrimonial: aconseja a los esposos que no son felices",
+          "Director de campos recreativos: organiza juegos para los jóvenes en los campos recreativos",
+          "Psicólogo clínico: ayuda a las personas que se sienten infelices con su vida",
+          "Maestro de Ciencias Sociales: enseña historia, gobierno, geografía",
+          "Director de Agencia de Bienestar Social: es el jefe de personal de quienes ayudan a otros a conseguir ayuda económica cuando no pueden trabajar",
+          "Ayudante del superintendente de Escuelas Municipales: es el auxiliar del superintendente, que a su vez es el director de todas las escuelas",
+          "Consejero personal: auxilia a quienes tienen problemas con las tareas escolares, con los amigos o con su familia",
+          "Asistente de Casos Siquiátricas: ayuda a las personas que tienen problemas con los amigos, con la familia o con las tareas escolares",
+          "Consejero Vocacional: ayuda a quienes desean encontrar un trabajo que les guste"
+
+
+        ],
+        [
+          "Especulador: el que se arriesga para ganar dinero (bolsa de valores)",
+          "Corredor de Bolsa: compra y vende acciones en la Bolsa de Valores",
+          "Representante de fábricas: agente que vende los productos de una o otra compañía",
+          "Productor de televisión: produce espectáculos para la televisión",
+          "Gerente de hoteles: dirige o maneja hoteles",
+          "Ejecutivo de empresas: jefe de una compañía empresarial",
+          "Gerente de restaurante: maneja restaurantes, emplea meseras, cajeros y cocineros",
+          "Maestro de ceremonias: es la persona que presenta al público a los participantes de un espectáculo",
+          "Agente viajero: vende artículos en varias ciudades",
+          "Corredor de bienes raíces: vende casas y terrenos",
+          "Consultor de Relaciones Industriales: ayuda a las personas a producir más en los negocios",
+          "Director de campañas políticas: dirige a la campaña de las personas que aspiran a puestos públicos"
+
+
+        ],
+        [
+          "Contador: lleva cuenta del dinero que se gasta y que se gana en los negocios",
+          "Experto en Control de Calidad: vigila que los obreros hagan buen trabajo",
+          "Revisor de presupuestos: aconseja a los empresarios la forma de invertir su dinero",
+          "Estadístico: trabaja con número",
+          "Taquigrafía de tribunales: toma nota de todo lo que se dice durante los juicios que se ventilan en los tribunales",
+          "Cajero bancario: recibe y entrega dinero en las ventanillas de los bancos",
+          "Controlador de Inventarios: recuenta las existencias que tiene una tienda o negocio en un momento dado",
+          "Analista financiero: determina si una persona o negocio está gastando el dinero debidamente",
+          "Estimador de costos: trata de fijar el costo que tendrá los trabajos",
+          "Pagador de nómina: calcula las cantidades que la gente debe recibir de acuerdo con sus salarios",
+          "Inspector bancario: comprueba que los bancos estén manejando el dinero adecuadamente",
+          "Especialista en impuestos: ayuda a las personas a calcular los impuestos que tienen que pagar"
+
+          
+        ]
+      ]
+    },
+    
+    
+    
+    
+    {
+      "name":"Auto-evaluaciones",
+      "description":"Evalúese a sí mismo(a) en cada una de las siguientes características en comparación con otas personas de su misma edad. Proporcione la evaluación más exacta de como usted se ve a sí mismo. Seleccione el numero apropiado y evite darse la misma puntación en cada habilidad.",
+      "questions":[
+        [
+          "Habilidad Mecánica",
+          "Destrezas Manuales"
+        ],
+        [
+          "Habilidad Científica",
+          "Habilidad Matemática"
+        ],
+        [
+          "Habilidad Artística",
+          "Habilidad Musical"
+        ],
+        [
+          "Habilidad para enseñar",
+          "Entendimiento de otros"
+        ],
+        [
+          "Habilidad para ventas",
+          "Habilidad Gerencial"
+        ],
+        [
+          "Habilidad de oficinista",
+          "Destrezas de oficina"
+        ]
+      ]
+    }
+  ]
+}

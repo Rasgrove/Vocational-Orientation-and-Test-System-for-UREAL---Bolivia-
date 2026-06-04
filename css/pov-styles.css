@@ -1,0 +1,142 @@
+body.pov-page {
+    padding-top: 0;
+}
+
+.pov-page .site-header {
+    position: relative;
+    width: 100%;
+    background-color: #ffc107; /* Color amarillo del header */
+}
+
+.pov-page .site-header .navbar {
+    padding: 10px 0;
+}
+
+.pov-page .site-header .navbar-brand {
+    display: flex;
+    align-items: center;
+}
+
+.pov-page .site-header .navbar-brand img {
+    width: 70px;
+    height: 70px;
+    margin-right: 15px;
+}
+
+.pov-page .site-header .navbar-brand span {
+    color: #dc3545;
+    font-size: 28px;
+    font-family: Voltaire, sans-serif;
+}
+
+.pov-page .header {
+    height: auto;
+    min-height: calc(100vh - 90px); /* Ajusta esto según la altura de tu header */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 0;
+    background: url("../assets/img/14.jpg") center / cover no-repeat;
+}
+
+.pov-page .header h1 {
+    font-size: 4em; /* Aumentado el tamaño */
+    margin-bottom: 20px;
+    color: #dc3545; /* Cambiado a rojo */
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5); /* Añadido sombra para mejor legibilidad */
+}
+
+.pov-page .header .lead {
+    font-size: 1.5em;
+    margin-bottom: 30px;
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.pov-page .header .btn-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.pov-page .header .btn {
+    font-size: 1.2em;
+    padding: 10px 30px;
+}
+
+@media (max-width: 768px) {
+    .pov-page .header h1 {
+        font-size: 3em;
+    }
+
+    .pov-page .header .lead {
+        font-size: 1.2em;
+    }
+
+    .pov-page .header .btn-container {
+        flex-direction: column;
+    }
+}
+
+.pov-page .container {
+    max-width: 100%;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.pov-header {
+    background-color: #ffc107;
+    padding: 10px 0;
+}
+
+.pov-header .navbar-brand {
+    display: flex;
+    align-items: center;
+}
+
+.pov-header .navbar-brand img {
+    margin-right: 15px;
+}
+
+.pov-header .navbar-brand span {
+    color: #dc3545;
+    font-size: 28px;
+    font-family: Voltaire, sans-serif;
+}
+
+.pov-header .nav-link {
+    color: #dc3545 !important;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.pov-header .btn-danger {
+    font-size: 16px;
+    font-family: Voltaire, sans-serif;
+    font-weight: bold;
+    border-radius: 20px;
+    padding: 8px 20px;
+}
+
+.pov-main .header {
+    height: auto;
+    min-height: calc(100vh - 90px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 50px 0;
+    background: url("../assets/img/14.jpg") center / cover no-repeat;
+}
+
+.pov-main .header h1 {
+    font-size: 4em;
+    margin-bottom: 20px;
+    color: #dc3545;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+

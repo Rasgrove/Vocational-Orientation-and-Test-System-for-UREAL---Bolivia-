@@ -1,0 +1,70 @@
+#contact {
+    background-color: #dc3545;
+    color: white;
+    padding: 40px 0;
+    text-align: center;
+}
+
+#contact .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+#contact .section-heading {
+    font-size: 48px;
+    font-family: 'Voltaire', sans-serif;
+    margin-bottom: 30px;
+}
+
+#contact .contact-info {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+#contact .contact-item {
+    margin: 10px;
+    flex-basis: calc(25% - 20px);
+}
+
+#contact .contact-item i {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+#contact .contact-item p {
+    margin: 0;
+}
+
+#contact .footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+#contact .footer-bottom p {
+    margin: 5px 0;
+}
+
+#contact a {
+    color: white;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    #contact .contact-item {
+        flex-basis: calc(50% - 20px);
+    }
+}
+
+@media (max-width: 480px) {
+    #contact .contact-item {
+        flex-basis: 100%;
+    }
+}

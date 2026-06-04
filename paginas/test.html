@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="es" ng-app="POV">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test de Orientación Vocacional - UREAL</title>
+    
+    <!-- Asegurarnos de cargar Angular y sus dependencias en el orden correcto -->
+    <script src="../vendor/jquery/jquery-2.1.4.min.js"></script>
+    <script src="../vendor/angular/angular.min.js"></script>
+    <script src="../js/povService.js"></script>
+    <script src="../js/app.js"></script>
+    <script src="../js/filters/filter_evaluation.js"></script>
+    <script src="../vendor/angular-chart/Chart.min.js"></script>
+    <script src="../vendor/angular-chart/angular-chart.min.js"></script>
+    <script src="../vendor/angular-tooltip/angular-tooltips.min.js"></script>
+    
+    <!-- Estilos -->
+    <link href="../css/bootstrap.min.css" rel="stylesheet">
+    <link href="../vendor/angular-chart/angular-chart.css" rel="stylesheet">
+    <link href="../vendor/angular-tooltip/angular-tooltips.min.css" rel="stylesheet">
+    
+    <style>
+        body { 
+            background-color: #f5f5f5; /* Fondo claro en lugar de negro */
+            color: #333; /* Texto oscuro */
+        }
+
+        .container {
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            padding: 20px;
+            margin: 10px auto;
+            max-width: 1200px;
+            width: 98%;
+        }
+
+        .table {
+            background: transparent;
+        }
+
+        .table th, .table td {
+            background-color: transparent !important;
+            color: #333;
+        }
+
+        .table-striped > tbody > tr:nth-child(odd) {
+            background-color: rgba(0,0,0,0.02);
+        }
+
+        .title {
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+
+        .lead {
+            color: #34495e;
+        }
+
+        .btn-success {
+            background-color: #27ae60;
+            border-color: #27ae60;
+        }
+
+        .btn-danger {
+            background-color: #c0392b;
+            border-color: #c0392b;
+        }
+
+        .paragraphs {
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Eliminar los fondos blancos que interfieren */
+        .table-responsive {
+            background: transparent;
+        }
+
+        tr.current-question {
+            background-color: rgba(39, 174, 96, 0.1) !important;
+        }
+
+        tr.answered {
+            opacity: 0.7;
+        }
+
+        tr.future-question {
+            opacity: 0.5;
+        }
+
+        /* Estilos para la sección de resultados */
+        #printable {
+            padding: 35px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            margin: 10px auto;
+            max-width: 1200px;
+            width: 98%;
+        }
+
+        #printable h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        #result {
+            margin: 25px 0;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .text-muted {
+            color: #666;
+            font-size: 1.1em;
+        }
+
+        .text-primary {
+            color: #3498db;
+            margin-top: 20px;
+        }
+
+        .text-success {
+            color: #27ae60;
+        }
+
+        .text-info {
+            color: #2980b9;
+        }
+
+        .paragraphs {
+            line-height: 1.6;
+            margin: 10px 0;
+        }
+
+        /* Estilos para las secciones de resultados */
+        .result-section {
+            margin: 15px 0;
+            padding: 20px 25px;
+            border-left: 4px solid #3498db;
+            background: #f8f9fa;
+        }
+
+        .result-section h4 {
+            color: #2c3e50;
+            margin-bottom: 15px;
+        }
+
+        /* Ajustes responsivos */
+        @media (max-width: 768px) {
+            #printable {
+                padding: 25px;
+                width: 100%;
+            }
+
+            .result-section {
+                padding: 15px 20px;
+            }
+        }
+
+        /* Mejorar el aspecto del gráfico */
+        canvas#bar {
+            max-width: 100%;
+            height: auto !important;
+            display: block;
+            margin: 20px auto;
+        }
+
+        .space {
+            margin: 20px 0;
+            text-align: center;
+        }
+
+        .btn-default {
+            margin: 10px auto;
+            padding: 10px 20px;
+            border-radius: 4px;
+        }
+
+        /* Ajuste responsivo para pantallas grandes */
+        @media (min-width: 1400px) {
+            .container, #printable {
+                max-width: 1400px; /* Más ancho en pantallas muy grandes */
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Agregar ng-cloak para evitar que se muestren las expresiones sin evaluar -->
+    <div class="container" ng-cloak>
+        <div id="test" ng-controller="BarCtrl">
+            <div id="inicio" class="header alt vert">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-md-12 text-center">
+                            <h1 class="title">Test de Orientación Vocacional</h1>
+                            <p class="lead">Toma el test de orientación vocacional y conoce tu carrera</p>
+                            
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+ <!-- Agregar antes del div ng-controller="BarCtrl" -->
+ <div class="container mb-4" id="test-panel">
+    <div class="row">
+        <div class="col-md-12">
+            <div class="card bg-dark text-white">
+                <div class="card-header">
+                    Modo Prueba
+                </div>
+                <div class="card-body">
+                    <div class="form-group">
+                        <label>Selecciona las 3 letras deseadas (en orden de importancia):</label>
+                        <div class="row">
+                            <div class="col-md-4">
+                                <select id="first-letter" class="form-control" onchange="updateSelections()">
+                                    <option value="">Primera letra</option>
+                                    <option value="R">R (Realista)</option>
+                                    <option value="I">I (Investigador)</option>
+                                    <option value="A">A (Artístico)</option>
+                                    <option value="S">S (Social)</option>
+                                    <option value="E">E (Emprendedor)</option>
+                                    <option value="C">C (Convencional)</option>
+                                </select>
+                            </div>
+                            <div class="col-md-4">
+                                <select id="second-letter" class="form-control" onchange="updateSelections()">
+                                    <option value="">Segunda letra</option>
+                                </select>
+                            </div>
+                            <div class="col-md-4">
+                                <select id="third-letter" class="form-control" onchange="updateSelections()">
+                                    <option value="">Tercera letra</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button class="btn btn-primary mt-3" onclick="autoResponder()">Auto-responder preguntas</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+            <div class="row" ng-hide="endOfQuestions">
+                <div class="col-md-12">
+                    <h3>{{sections[currentSection].name}} <em tooltip-smart="true" tooltips tooltip-size="small" tooltip-template="Sección actual">({{currentSection+1}}/4)</em></h3>
+                    <p class="paragraphs">{{sections[currentSection].description}}</p>
+                    
+                    <!-- Sección de preguntas -->
+                    <div class="container" ng-hide="showEvaluation">
+                        <div class="row text-center">
+                            <div class="col-md-12 margin-bottom">
+                                <div class="table-responsive">
+                                    <table class="table table-striped">
+                                        <thead>
+                                            <tr>
+                                                <th><p>Preguntas</p></th>
+                                                <th><p>Selección</p></th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr ng-repeat="q in sections[currentSection].questions[currentVariable]" 
+                                                ng-class="{'answered': $index < currentQuestion, 'current-question': $index == currentQuestion, 'future-question': $index > currentQuestion}">
+                                                <th><h4 class="capitalize-first"><span>{{q}}</span></h4></th>
+                                                <th>
+                                                    <button type="button" ng-disabled="$index != currentQuestion" class="btn btn-success" ng-click="saveClick(1)">{{textQuestionSection[sectionOfYes].yes}}</button>
+                                                    <button type="button" ng-disabled="$index != currentQuestion" class="btn btn-danger" ng-click="saveClick(0)">{{textQuestionSection[sectionOfYes].no}}</button>
+                                                </th>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Sección de autoevaluación -->
+                    <div class="container" ng-show="showEvaluation">
+                        <div ng-repeat="q in sections[currentSection].questions[currentVariable]" ng-show="currentQuestion == $index" class="row text-center">
+                            <div class="col-md-12">
+                                <h2>{{q}}</h2>
+                            </div>
+                            <div class="text-center col-md-12 col-sm-12 col-xs-12">
+                                <button type="button" ng-repeat="answer in autoEvaluation" ng-click="saveClick(answer)" class="btn btn-default">{{answer | numberEva}}</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navegación -->
+                    <nav class="text-center">
+                        <ul class="pagination">
+                            <li ng-class="{'active': currentVariable==0, 'disabled': currentVariable!=0}"><a>1</a></li>
+                            <li ng-class="{'active': currentVariable==1, 'disabled': currentVariable!=1}"><a>2</a></li>
+                            <li ng-class="{'active': currentVariable==2, 'disabled': currentVariable!=2}"><a>3</a></li>
+                            <li ng-class="{'active': currentVariable==3, 'disabled': currentVariable!=3}"><a>4</a></li>
+                            <li ng-class="{'active': currentVariable==4, 'disabled': currentVariable!=4}"><a>5</a></li>
+                            <li ng-class="{'active': currentVariable==5, 'disabled': currentVariable!=5}"><a>6</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+
+            <div id="printable" ng-show="endOfQuestions">
+                <h2>¡Resultados!</h2>
+                
+                <div id="result">
+                    <canvas id="bar" class="chart chart-bar"
+                            chart-data="data" 
+                            chart-labels="labels">
+                    </canvas>
+                </div>
+
+                <div class="result-section">
+                    <h4>Combinación de letras:</h4>
+                    <h5 class="text-muted">{{suggestedCode}}</h5>
+                </div>
+                
+                <div class="result-section" ng-repeat="message in messages">
+                    <h5 class="text-primary">{{message.name}}</h5>
+                    <p class="paragraphs">{{message.description}}</p>
+                    <p class="paragraphs">{{message.ocupations}}</p>
+                </div>
+
+                <div class="result-section">
+                    <h4>Oferta académica</h4>
+                    <div ng-repeat="career in careersSuggestions">
+                        <h5 class="text-success">{{career.name}}</h5>
+                    </div>
+                </div>
+
+                <div class="result-section" ng-show="noOrdinaryCareer==true">
+                    <h4>Oferta académica sin prioridad en peso de personalidad</h4>
+                    <div ng-repeat="career in careersSuggestionsNoOrder">
+                        <h5 class="text-success">{{career}}</h5>
+                    </div>
+                </div>
+
+                <div class="result-section">
+                    <h4>Conclusión:</h4>
+                    <p class="paragraphs text-info" ng-show="showPsMessage==true">{{psMessage}}</p>
+                    <p class="paragraphs text-info" ng-show="showNothingFound==true">{{nothingFound}}</p>
+                </div>
+            </div>
+
+            <!-- Botones de control separados -->
+            <div class="container space text-center">
+                <div class="row">
+                    <div class="col-md-12">
+                        <button id="restablecer" class="btn btn-default btn-lg" ng-click="restartEverything()">
+                            <i class="fa fa-refresh"></i> Restablecer
+                        </button>
+                        <br/><br/>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Agregar script de inicialización -->
+    <script>
+        // Verificar que Angular se haya cargado correctamente
+        angular.element(document).ready(function() {
+            if (!angular.element(document.body).injector()) {
+                console.error('Angular no se inicializó correctamente');
+            }
+        });
+    </script>
+
+   
+
+    <!-- Agregar antes de cerrar el body -->
+    <script>
+    function autoResponder() {
+        const firstLetter = document.getElementById('first-letter').value;
+        const secondLetter = document.getElementById('second-letter').value;
+        const thirdLetter = document.getElementById('third-letter').value;
+
+        if (!firstLetter || !secondLetter || !thirdLetter) {
+            alert('Por favor selecciona las tres letras');
+            return;
+        }
+
+        const scope = angular.element(document.getElementById('test')).scope();
+        const $timeout = angular.element(document.getElementById('test')).injector().get('$timeout');
+
+        // Probabilidades base con variación aleatoria
+        const probabilidades = {
+            R: 0.2 + Math.random() * 0.1, // probabilidad base con pequeña variación
+            I: 0.2 + Math.random() * 0.1,
+            A: 0.2 + Math.random() * 0.1,
+            S: 0.2 + Math.random() * 0.1,
+            E: 0.2 + Math.random() * 0.1,
+            C: 0.2 + Math.random() * 0.1
+        };
+
+        // Ajustar probabilidades para las letras seleccionadas con variación
+        probabilidades[firstLetter] = 0.85 + Math.random() * 0.1;  // 85-95% de respuestas positivas
+        probabilidades[secondLetter] = 0.65 + Math.random() * 0.1; // 65-75% de respuestas positivas
+        probabilidades[thirdLetter] = 0.45 + Math.random() * 0.1;  // 45-55% de respuestas positivas
+
+        function simularRespuestas() {
+            const interval = setInterval(() => {
+                if (scope.endOfQuestions) {
+                    clearInterval(interval);
+                    return;
+                }
+
+                const buttons = document.querySelectorAll('button[ng-click="saveClick(1)"], button[ng-click="saveClick(0)"]');
+                
+                if (buttons.length >= 2) {
+                    const currentLetter = scope.labels[scope.currentVariable];
+                    const prob = probabilidades[currentLetter] || (0.2 + Math.random() * 0.1);
+                    
+                    // Agregar pequeña variación adicional en cada respuesta
+                    const variacionRespuesta = Math.random() * 0.1 - 0.05; // ±5% de variación
+                    const shouldClickYes = Math.random() < (prob + variacionRespuesta);
+                    
+                    $timeout(() => {
+                        if (shouldClickYes) {
+                            angular.element(buttons[0]).triggerHandler('click');
+                        } else {
+                            angular.element(buttons[1]).triggerHandler('click');
+                        }
+                    });
+                }
+            }, 1); // Reducido a 10ms para que sea más rápido
+        }
+
+        simularRespuestas();
+    }
+    </script>
+
+    <script>
+    const letters = [
+        {value: 'R', text: 'R (Realista)'},
+        {value: 'I', text: 'I (Investigador)'},
+        {value: 'A', text: 'A (Artístico)'},
+        {value: 'S', text: 'S (Social)'},
+        {value: 'E', text: 'E (Emprendedor)'},
+        {value: 'C', text: 'C (Convencional)'}
+    ];
+
+    function updateSelections() {
+        const first = document.getElementById('first-letter').value;
+        const second = document.getElementById('second-letter').value;
+        const third = document.getElementById('third-letter').value;
+
+        // Actualizar segundo selector
+        const secondSelect = document.getElementById('second-letter');
+        secondSelect.innerHTML = '<option value="">Segunda letra</option>';
+        letters.forEach(letter => {
+            if (letter.value !== first && letter.value !== third) {
+                const option = new Option(letter.text, letter.value);
+                secondSelect.add(option);
+            }
+        });
+
+        // Actualizar tercer selector
+        const thirdSelect = document.getElementById('third-letter');
+        thirdSelect.innerHTML = '<option value="">Tercera letra</option>';
+        letters.forEach(letter => {
+            if (letter.value !== first && letter.value !== second) {
+                const option = new Option(letter.text, letter.value);
+                thirdSelect.add(option);
+            }
+        });
+
+        // Mantener los valores seleccionados
+        if (second) secondSelect.value = second;
+        if (third) thirdSelect.value = third;
+    }
+
+    // Inicializar los selectores cuando se carga la página
+    document.addEventListener('DOMContentLoaded', () => {
+        // Llenar el segundo y tercer selector inicialmente
+        const secondSelect = document.getElementById('second-letter');
+        const thirdSelect = document.getElementById('third-letter');
+        
+        letters.forEach(letter => {
+            secondSelect.add(new Option(letter.text, letter.value));
+            thirdSelect.add(new Option(letter.text, letter.value));
+        });
+    });
+    </script>
+</body>
+</html>
